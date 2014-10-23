@@ -15,10 +15,10 @@ Cozy Calendar makes your event management easy. Main features are:
 
 ### [Context : generalities calendar components, iCal and date handling in javascript.](Generalities-about-calendar-components,-iCal-and-date-handling-in-js)
 
-### Event doctype
-### Alarm doctype
+### [Event doctype](Doctype-Event)
+### [Alarm doctype](Doctype-Alarm)
 ### cozy-calendar developer guide
-### iCal serialization and iCal clients tricks
+### [iCal serialization and iCal clients tricks](iCal-serialization)
 
 ## License
 
