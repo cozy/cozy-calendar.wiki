@@ -17,7 +17,7 @@ Cozy Calendar makes your event management easy. Main features are:
 
 ### [Event doctype](Doctype-Event)
 ### [Alarm doctype](Doctype-Alarm)
-### cozy-calendar developer guide
+### [cozy-calendar developer guide](developer-guide)
 ### [iCal serialization and iCal clients tricks](iCal-serialization)
 
 ## License
