@@ -38,8 +38,21 @@ Use case : the new year, January, the first.
 
 The event is tight to the date only. It starts at the beginning of the day on each local time it is looked at.
 
-**AllDay event are defined by a date, whitout time indication.**
+**AllDay event are defined by a date, without time indication.**
 
 Start and end date shows only dates : `start: "2015-01-01"`
  
+
+## Alarm
+Readable VAlarm iCal specifications: http://www.kanzaki.com/docs/ical/valarm.html
+
+iCal defines VAlarm as reminders on VEvent or VTodo components. The TRIGGER field of VAlarm defines when the alarm should fire. It can be a fixed Datetime, or [duration](http://www.kanzaki.com/docs/ical/duration.html) added to the start of the event, to create the trigger's datetime. Duration use a [specific syntax](http://www.kanzaki.com/docs/ical/duration-t.html) as -PT10M (_ie_: 10 minutes before).
+
+## Date handling in javascript
+
+Javascript provide the Date object to handle date and time. Date is not handy to work with timezones, because Date use the timezone of the environment it is running in : the browser (which take it from the OS), or LC_TIME locale variable in nodejs ; but doesn't provide a method to know which timezone it is using (getTimezoneOffset() isn't enough to know easily where are the change times), and doesn't allow to switch to another timezone.
+
+
+
+
 
