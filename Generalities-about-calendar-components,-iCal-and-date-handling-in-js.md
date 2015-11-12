@@ -41,6 +41,7 @@ The event is tight to the date only. It starts at the beginning of the day on ea
 **AllDay event are defined by a date, without time indication.**
 
 Start and end date shows only dates : `start: "2015-01-01"`
+That means: my event will always be on 14h00, Paris time; whatever the user's timezone is. The reference is the event's timezone, not the user's one.
  
 
 ## Alarm
